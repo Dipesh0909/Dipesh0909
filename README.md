@@ -1,16 +1,33 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Dipesh</h1>
+<h3 align="center">💻 Tech Enthusiast | Backend Learner | Exploring Git & GitHub</h3>
 
-<!--
-**Dipesh0909/Dipesh0909** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🚀 About Me
+- 🌱 Currently learning **Git & GitHub**
+- 💡 Interested in **Backend Development**
+- 🐍 Working with **Python & Django**
+- 🎯 Goal: To become a skilled Software Developer
+- 📚 Always learning and improving
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,django,git,github" />
+</p>
+
+---
+
+
+---
+
+### 🔗 Connect With Me
+- 📫 Email:da436933@gmail.com  
+   
+
+---
+
+### ⚡ Fun Fact
+I love solving problems and exploring new technologies every day 🚀
